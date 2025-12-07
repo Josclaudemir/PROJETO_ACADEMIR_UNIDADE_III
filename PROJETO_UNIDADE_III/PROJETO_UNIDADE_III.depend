@@ -1,0 +1,76 @@
+# depslib dependency file v1.0
+1765115632 source:c:\users\bola3\documents\nova pasta\projeto_unidade_iii\main.cpp
+	"Sistema.h"
+	"Utils.h"
+	<iostream>
+	<limits>
+
+1765115604 c:\users\bola3\documents\nova pasta\projeto_unidade_iii\include\sistema.h
+	<vector>
+	"Exercicio.h"
+	"Ficha.h"
+	"Historico.h"
+
+1765115058 c:\users\bola3\documents\nova pasta\projeto_unidade_iii\include\exercicio.h
+	<string>
+	<iostream>
+
+1765115482 c:\users\bola3\documents\nova pasta\projeto_unidade_iii\include\ficha.h
+	<string>
+	<vector>
+	"Exercicio.h"
+
+1765115537 c:\users\bola3\documents\nova pasta\projeto_unidade_iii\include\historico.h
+	<string>
+	<vector>
+
+1765114985 c:\users\bola3\documents\nova pasta\projeto_unidade_iii\include\utils.h
+	<iostream>
+	<string>
+	<ctime>
+	<cstdlib>
+	<limits>
+
+1765115351 source:c:\users\bola3\documents\nova pasta\projeto_unidade_iii\src\cardio.cpp
+	"Cardio.h"
+	<iostream>
+	<iomanip>
+
+1765115351 c:\users\bola3\documents\nova pasta\projeto_unidade_iii\include\cardio.h
+	"Exercicio.h"
+
+1765115058 source:c:\users\bola3\documents\nova pasta\projeto_unidade_iii\src\exercicio.cpp
+	"Exercicio.h"
+
+1765115482 source:c:\users\bola3\documents\nova pasta\projeto_unidade_iii\src\ficha.cpp
+	"Ficha.h"
+	<iostream>
+	<iomanip>
+
+1765115416 source:c:\users\bola3\documents\nova pasta\projeto_unidade_iii\src\forca.cpp
+	"Forca.h"
+	<iostream>
+	<iomanip>
+
+1765115416 c:\users\bola3\documents\nova pasta\projeto_unidade_iii\include\forca.h
+	"Exercicio.h"
+
+1765115537 source:c:\users\bola3\documents\nova pasta\projeto_unidade_iii\src\historico.cpp
+	"Historico.h"
+	<iostream>
+	<fstream>
+	<iomanip>
+	<sstream>
+	"Utils.h"
+
+1765116180 source:c:\users\bola3\documents\nova pasta\projeto_unidade_iii\src\sistema.cpp
+	"Sistema.h"
+	"Cardio.h"
+	"Forca.h"
+	"Utils.h"
+	<iostream>
+	<fstream>
+	<limits>
+	<sstream>
+	<iomanip>
+
